@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28",
-  "source": "Google and YouTube search suggestions for India (gl=in), and titles/hashtags of top Indian tender videos on YouTube, 15 Nov 2026. Search volumes not measured (Semrush had no API units). Refreshed 21 Nov 2026 from the same Google/YouTube India suggestions and top YouTube results. Refreshed 28 Nov 2026 from the same Google/YouTube India suggestions.",
+  "updated": "2026-12-05",
+  "source": "Google and YouTube search suggestions for India (gl=in), and titles/hashtags of top Indian tender videos on YouTube, 15 Nov 2026. Search volumes not measured (Semrush had no API units). Refreshed 21 Nov 2026 from the same Google/YouTube India suggestions and top YouTube results. Refreshed 28 Nov 2026 from the same Google/YouTube India suggestions. Refreshed 5 Dec 2026 from the same Google/YouTube India suggestions.",
   "rules": [
     "Lead with the exact phrase people search (from this file), word for word, in the first line of every caption, in the YouTube title, and in the reel's first on-screen text. Never use a phrase the post doesn't answer.",
     "YouTube Shorts title: exact search phrase first, then the topic, then '| TenderTez'; under 70 characters so it isn't cut on phones.",
@@ -42,7 +42,10 @@
         "emd exemption",
         "earnest money deposit",
         "emd meaning",
-        "gem emd refund"
+        "gem emd refund",
+        "tender emd percentage",
+        "emd tender meaning",
+        "e tender emd refund process"
       ],
       "hashtags": [
         "#emd",
@@ -143,7 +146,8 @@
         "tender kaise dekhe",
         "tender kaise bharte hai",
         "tender kaise le",
-        "how to apply for e tender"
+        "how to apply for e tender",
+        "tender kaise check kare"
       ],
       "hashtags": [
         "#tenderkaisebhare",
